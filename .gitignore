@@ -1,0 +1,24 @@
+# 严禁提交任何松下官方固件、刷机包、个人校准备份或密钥文件
+01_官方V24固件放这里/*.bin
+01_官方V24固件放这里/*.BIN
+01_官方V24固件放这里/*.zip
+01_官方V24固件放这里/*.ZIP
+02_把你的cube调色文件放这里/*.cube
+02_把你的cube调色文件放这里/*.CUBE
+02_把你的cube调色文件放这里/*.cub
+02_把你的cube调色文件放这里/*.CUB
+03_机内校准自动备份_S1_BAK/*.bin
+03_机内校准自动备份_S1_BAK/*.BIN
+
+S1___V*.bin
+S1___V*.BIN
+*.upd
+03_program*.bin
+S1_BAK*.BIN
+.env*
+*secret*
+*aes_key*
+
+__pycache__/
+*.pyc
+build_tmp/

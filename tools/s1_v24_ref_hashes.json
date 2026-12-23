@@ -1,0 +1,631 @@
+{
+  "expected_file_size": 90226176,
+  "stock_outer_crc32": "0x48830b6a",
+  "stock_hdr_a_28b": "5550440000020000000200004d433839320000000000000000000000",
+  "stock_hdr_b_32b": "0400010050111612000000000300000000000000030000000002000000bc6005",
+  "prog_base_va": 1245184,
+  "components": [
+    {
+      "idx": 0,
+      "name": "loader1",
+      "lock": "BOOT",
+      "meta28": "6c6f6164657231000000000000140000001000000000000003000000",
+      "sha256": "4913f493636ed435d185ca3e5bea7a49eec28195606c99845d38ec68d91ccc5b",
+      "rel_off": 5120,
+      "size": 4096,
+      "enc": 3
+    },
+    {
+      "idx": 1,
+      "name": "loader2",
+      "lock": "BOOT",
+      "meta28": "6c6f6164657232000000000000240000009800000010000003000000",
+      "sha256": "e07145ab4ed2b74447ea461b19ce2a7febb664473cdf2337034ff3baeb694e70",
+      "rel_off": 9216,
+      "size": 38912,
+      "enc": 3
+    },
+    {
+      "idx": 2,
+      "name": "loader3",
+      "lock": "BOOT",
+      "meta28": "6c6f6164657233000000000000bc000000c0000000a8000003000000",
+      "sha256": "8f231a90a0e4d120b0ed6de4092bf1d2e8e70eb7916568588da2f82d03557fbf",
+      "rel_off": 48128,
+      "size": 49152,
+      "enc": 3
+    },
+    {
+      "idx": 3,
+      "name": "program",
+      "lock": "CORE",
+      "meta28": "70726f6772616d0000000000007c01000000e2000000080003000000",
+      "sha256": "1fd2db11a58b265755a019dd4df6f0183f6d59a61c16485408d589393cca0f06",
+      "rel_off": 97280,
+      "size": 14811136,
+      "enc": 3
+    },
+    {
+      "idx": 4,
+      "name": "storage",
+      "lock": "BOOT",
+      "meta28": "73746f726167650000000000007ce300000000000000240102000000",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "rel_off": 14908416,
+      "size": 0,
+      "enc": 2
+    },
+    {
+      "idx": 5,
+      "name": "postboot1",
+      "lock": "RESTRICTED",
+      "meta28": "706f7374626f6f7431000000007ce300000048000000240103000000",
+      "sha256": "c1878db5c769bb21db449193d1758815fd21f050e253386ec5e33c1af68bcfe7",
+      "rel_off": 14908416,
+      "size": 4718592,
+      "enc": 3
+    },
+    {
+      "idx": 6,
+      "name": "postboot2",
+      "lock": "HW_CAL",
+      "meta28": "706f7374626f6f7432000000007c2b010000020000006c0103000000",
+      "sha256": "17e0410137d228d5f072d748b79ca1bce68e281910dbb4935f8ba6572fad80fa",
+      "rel_off": 19627008,
+      "size": 131072,
+      "enc": 3
+    },
+    {
+      "idx": 7,
+      "name": "postboot3",
+      "lock": "RESTRICTED",
+      "meta28": "706f7374626f6f7433000000007c2d0100007e0000006e0103000000",
+      "sha256": "ab09130916a852fd88667911c69bf794d2d13929ff67ab8c19104224c99096b8",
+      "rel_off": 19758080,
+      "size": 8257536,
+      "enc": 3
+    },
+    {
+      "idx": 8,
+      "name": "postboot4",
+      "lock": "HW_CAL",
+      "meta28": "706f7374626f6f7434000000007cab01000002000000ec0103000000",
+      "sha256": "2a2fe4bd02ad0b58a3643e252b6e3eec513447be1f37178c5a09c51049a50c91",
+      "rel_off": 28015616,
+      "size": 131072,
+      "enc": 3
+    },
+    {
+      "idx": 9,
+      "name": "postboot5",
+      "lock": "RESTRICTED",
+      "meta28": "706f7374626f6f7435000000007cad0100000e000000ee0103000000",
+      "sha256": "8d54c74c4eaf5551aad10aa341bca756e1818899ae431e6ccde194d50c09b063",
+      "rel_off": 28146688,
+      "size": 917504,
+      "enc": 3
+    },
+    {
+      "idx": 10,
+      "name": "dram_sleep",
+      "lock": "HW_CAL",
+      "meta28": "6472616d5f736c6565700000007cbb01001800000000fc0103000000",
+      "sha256": "d5c37c55ea995f6d41cab827990e87196b90954451d4b81ccb2f70cc711a8c2b",
+      "rel_off": 29064192,
+      "size": 6144,
+      "enc": 3
+    },
+    {
+      "idx": 11,
+      "name": "eep_ow_a",
+      "lock": "HW_CAL",
+      "meta28": "6565705f6f775f61000000000094bb01000002000000fe0103000000",
+      "sha256": "b02b48369ab0b316dd2f614e2e68f52002aebcddc7ae22b37f38b794470873f8",
+      "rel_off": 29070336,
+      "size": 131072,
+      "enc": 3
+    },
+    {
+      "idx": 12,
+      "name": "eep_ow_b",
+      "lock": "HW_CAL",
+      "meta28": "6565705f6f775f62000000000094bd01000002000000000203000000",
+      "sha256": "b02b48369ab0b316dd2f614e2e68f52002aebcddc7ae22b37f38b794470873f8",
+      "rel_off": 29201408,
+      "size": 131072,
+      "enc": 3
+    },
+    {
+      "idx": 13,
+      "name": "eep_adj",
+      "lock": "HW_CAL",
+      "meta28": "6565705f61646a00000000000094bf01000002000000020203000000",
+      "sha256": "875a5e0429a04c6af4f55f468d3fe04bc3c340bb23832374d72c763100e95da6",
+      "rel_off": 29332480,
+      "size": 131072,
+      "enc": 3
+    },
+    {
+      "idx": 14,
+      "name": "eep_fix",
+      "lock": "HW_CAL",
+      "meta28": "6565705f66697800000000000094c101000002000000040203000000",
+      "sha256": "2604bad63d67d46e95e1093bf787e41ebee4c0eb0e81681ad3e60931acd9bef5",
+      "rel_off": 29463552,
+      "size": 131072,
+      "enc": 3
+    },
+    {
+      "idx": 15,
+      "name": "eep_act_a",
+      "lock": "HW_CAL",
+      "meta28": "6565705f6163745f610000000094c301000800000000060203000000",
+      "sha256": "59aa79d1fdaa9ed58e3eb53b3bad24ca7301ad21fd2f967af4ec8a7c518ecf4a",
+      "rel_off": 29594624,
+      "size": 2048,
+      "enc": 3
+    },
+    {
+      "idx": 16,
+      "name": "eep_act_b",
+      "lock": "HW_CAL",
+      "meta28": "6565705f6163745f62000000009cc301000800000000080203000000",
+      "sha256": "59aa79d1fdaa9ed58e3eb53b3bad24ca7301ad21fd2f967af4ec8a7c518ecf4a",
+      "rel_off": 29596672,
+      "size": 2048,
+      "enc": 3
+    },
+    {
+      "idx": 17,
+      "name": "history",
+      "lock": "PERSIST_DB",
+      "meta28": "686973746f7279000000000000a4c3010000040000000a0202000000",
+      "sha256": "8a39d2abd3999ab73c34db2476849cddf303ce389b35826850f9a700589b4a90",
+      "rel_off": 29598720,
+      "size": 262144,
+      "enc": 2
+    },
+    {
+      "idx": 18,
+      "name": "music",
+      "lock": "RESTRICTED",
+      "meta28": "6d757369630000000000000000a4c7010000360000000e0203000000",
+      "sha256": "5dcc34ae10f9d7be2150752d7fbf4e7bae58d585ea3b3eeff93e985cf557c723",
+      "rel_off": 29860864,
+      "size": 3538944,
+      "enc": 3
+    },
+    {
+      "idx": 19,
+      "name": "osdover",
+      "lock": "RESTRICTED",
+      "meta28": "6f73646f766572000000000000a4fd01000098000000440203000000",
+      "sha256": "931b59ec0792d120e48cdaae3bd62e5e4bf2dbcc8db02f9d559919182f2ff11d",
+      "rel_off": 33399808,
+      "size": 9961472,
+      "enc": 3
+    },
+    {
+      "idx": 20,
+      "name": "osddata",
+      "lock": "RESTRICTED",
+      "meta28": "6f736464617461000000000000a4950200009e000000dc0203000000",
+      "sha256": "0610f1ab5ef3086fbd48aaf8c03470ae2c1e00e3e734b29f113d3f72a7d10f2b",
+      "rel_off": 43361280,
+      "size": 10354688,
+      "enc": 3
+    },
+    {
+      "idx": 21,
+      "name": "fileinfo",
+      "lock": "PERSIST_DB",
+      "meta28": "66696c65696e666f0000000000a4330300000e0000007a0302000000",
+      "sha256": "03cdeacb6a286652f8b3a2e4a6d6a3f81d4952762eb12b1659338722c7ab4a5b",
+      "rel_off": 53715968,
+      "size": 917504,
+      "enc": 2
+    },
+    {
+      "idx": 22,
+      "name": "ninsho_db",
+      "lock": "PERSIST_DB",
+      "meta28": "6e696e73686f5f646200000000a4410300000a000000880302000000",
+      "sha256": "ff6335069b6e140eb47149d847aea80bf7e2b06bd80ae9708aa382efb3ae21ee",
+      "rel_off": 54633472,
+      "size": 655360,
+      "enc": 2
+    },
+    {
+      "idx": 23,
+      "name": "koutei_kao",
+      "lock": "HW_CAL",
+      "meta28": "6b6f757465695f6b616f000000a44b0300c001000000920303000000",
+      "sha256": "0fb19aef2e26fbb568abce93c300cb41b2754c6e309726c880fd11c2a1f7776d",
+      "rel_off": 55288832,
+      "size": 114688,
+      "enc": 3
+    },
+    {
+      "idx": 24,
+      "name": "avchd_info",
+      "lock": "PERSIST_DB",
+      "meta28": "61766368645f696e666f000000644d03004000000000940302000000",
+      "sha256": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+      "rel_off": 55403520,
+      "size": 16384,
+      "enc": 2
+    },
+    {
+      "idx": 25,
+      "name": "wifi_info",
+      "lock": "PERSIST_DB",
+      "meta28": "776966695f696e666f00000000a44d03000002000000960302000000",
+      "sha256": "fa43239bcee7b97ca62f007cc68487560a39e19f74f3dde7486db3f98df8e471",
+      "rel_off": 55419904,
+      "size": 131072,
+      "enc": 2
+    },
+    {
+      "idx": 26,
+      "name": "menu_save",
+      "lock": "PERSIST_DB",
+      "meta28": "6d656e755f7361766500000000a44f03000002000000980302000000",
+      "sha256": "b5a41c3758763bbec72769fab4a2533bf2db0b6312d93d25a695f9e4b9e02260",
+      "rel_off": 55550976,
+      "size": 131072,
+      "enc": 2
+    },
+    {
+      "idx": 27,
+      "name": "zboot",
+      "lock": "HW_CAL",
+      "meta28": "7a626f6f740000000000000000a451030008000000009a0303000000",
+      "sha256": "e1115337f32801d64072065a30b5fdb9f876f6263f2e0c0f2b9aac8d3f7c4352",
+      "rel_off": 55682048,
+      "size": 2048,
+      "enc": 3
+    },
+    {
+      "idx": 28,
+      "name": "dtb",
+      "lock": "HW_CAL",
+      "meta28": "64746200000000000000000000ac51030010000000089a0303000000",
+      "sha256": "d70a6ba5647d982e006c342f5079a79b89375675bc633f4a17ded3803a9b59f2",
+      "rel_off": 55684096,
+      "size": 4096,
+      "enc": 3
+    },
+    {
+      "idx": 29,
+      "name": "zimage",
+      "lock": "RESTRICTED",
+      "meta28": "7a696d61676500000000000000bc51030000280000009c0303000000",
+      "sha256": "33bcd3d059f1344a545a35d324b33f8be083a6b12f6b0df02b0f41d0387ac529",
+      "rel_off": 55688192,
+      "size": 2621440,
+      "enc": 3
+    },
+    {
+      "idx": 30,
+      "name": "rootfs1",
+      "lock": "RESTRICTED",
+      "meta28": "726f6f74667331000000000000bc7903000040000000c40303000000",
+      "sha256": "96f849f84d4774a1e5c4c69f27125aab93829ec8fe9a06edb8688e43b29d08c7",
+      "rel_off": 58309632,
+      "size": 4194304,
+      "enc": 3
+    },
+    {
+      "idx": 31,
+      "name": "rootfs2",
+      "lock": "RESTRICTED",
+      "meta28": "726f6f74667332000000000000bcb9030000c0000000040403000000",
+      "sha256": "8a34bbf275711ee531d03c8a879150378bec950e8b2859e6147163cbc4edbdb1",
+      "rel_off": 62503936,
+      "size": 12582912,
+      "enc": 3
+    },
+    {
+      "idx": 32,
+      "name": "apu0_data_i",
+      "lock": "RESTRICTED",
+      "meta28": "617075305f646174615f690000bc7904000002000000c40403000000",
+      "sha256": "81fa123c11a1a79594af02181d45e988e10aa1aa4297e8cd65bdcbaecff7b324",
+      "rel_off": 75086848,
+      "size": 131072,
+      "enc": 3
+    },
+    {
+      "idx": 33,
+      "name": "apu0_data_e",
+      "lock": "RESTRICTED",
+      "meta28": "617075305f646174615f650000bc7b04000002000000c60403000000",
+      "sha256": "b5a41c3758763bbec72769fab4a2533bf2db0b6312d93d25a695f9e4b9e02260",
+      "rel_off": 75217920,
+      "size": 131072,
+      "enc": 3
+    },
+    {
+      "idx": 34,
+      "name": "apu0_code_i",
+      "lock": "RESTRICTED",
+      "meta28": "617075305f636f64655f690000bc7d04000001000000c80403000000",
+      "sha256": "14320a9f0d89a641788055d6bdbdc2a944561f96219ba02fa6e6b9cb99a6ea99",
+      "rel_off": 75348992,
+      "size": 65536,
+      "enc": 3
+    },
+    {
+      "idx": 35,
+      "name": "apu0_code_e",
+      "lock": "RESTRICTED",
+      "meta28": "617075305f636f64655f650000bc7e04000001000000c90403000000",
+      "sha256": "71189f7fb6aed638640078fba3a35fda6c39c8962e74dcc75935aac948da9063",
+      "rel_off": 75414528,
+      "size": 65536,
+      "enc": 3
+    },
+    {
+      "idx": 36,
+      "name": "lns_fpga",
+      "lock": "HW_MCU",
+      "meta28": "6c6e735f667067610000000000bc7f04000002000000ca0403000000",
+      "sha256": "22e28ecefb9c0f3671f225ac593a9d55b0db01b4b5bf480a325232e54d801191",
+      "rel_off": 75480064,
+      "size": 131072,
+      "enc": 3
+    },
+    {
+      "idx": 37,
+      "name": "usbcharge",
+      "lock": "HW_MCU",
+      "meta28": "75736263686172676500000000bc8104000002000000cc0403000000",
+      "sha256": "03ef6315ba2b981032d1b63d2d8746d53af87f37042bbac4f09a8274b34ba4ac",
+      "rel_off": 75611136,
+      "size": 131072,
+      "enc": 3
+    },
+    {
+      "idx": 38,
+      "name": "ipu_data",
+      "lock": "RESTRICTED",
+      "meta28": "6970755f646174610000000000bc8304000004000000ce0403000000",
+      "sha256": "8a39d2abd3999ab73c34db2476849cddf303ce389b35826850f9a700589b4a90",
+      "rel_off": 75742208,
+      "size": 262144,
+      "enc": 3
+    },
+    {
+      "idx": 39,
+      "name": "ipu_code",
+      "lock": "RESTRICTED",
+      "meta28": "6970755f636f64650000000000bc8704000001000000d20403000000",
+      "sha256": "c8958782feff19752e0b81122b79f742d06d102343f08a2101fa4e8b1e2f572c",
+      "rel_off": 76004352,
+      "size": 65536,
+      "enc": 3
+    },
+    {
+      "idx": 40,
+      "name": "rc_data",
+      "lock": "RESTRICTED",
+      "meta28": "72635f64617461000000000000bc8804000004000000d40403000000",
+      "sha256": "736424438c98bbe9fde213cc237c09aff94003fa1b62bf39d80bf7a854eda718",
+      "rel_off": 76069888,
+      "size": 262144,
+      "enc": 3
+    },
+    {
+      "idx": 41,
+      "name": "rc_code",
+      "lock": "RESTRICTED",
+      "meta28": "72635f636f6465000000000000bc8c04000001000000d80403000000",
+      "sha256": "fc306a4463c9784a2f8f7f16f473bacc6f75ae0f49a69357c8d6c2cd805918c2",
+      "rel_off": 76332032,
+      "size": 65536,
+      "enc": 3
+    },
+    {
+      "idx": 42,
+      "name": "nr_data",
+      "lock": "RESTRICTED",
+      "meta28": "6e725f64617461000000000000bc8d04000004000000da0403000000",
+      "sha256": "e235e38856489970ba0cff0a6128391b7e56aa0f13f65ca06d2f2ce9b96ac76a",
+      "rel_off": 76397568,
+      "size": 262144,
+      "enc": 3
+    },
+    {
+      "idx": 43,
+      "name": "nr_code",
+      "lock": "RESTRICTED",
+      "meta28": "6e725f636f6465000000000000bc9104000001000000de0403000000",
+      "sha256": "2553aa1d7cc21e0750d81b0c671abbf361acd35d69d96b9d2f6ba47c52c434cf",
+      "rel_off": 76659712,
+      "size": 65536,
+      "enc": 3
+    },
+    {
+      "idx": 44,
+      "name": "hm_c_prog",
+      "lock": "RESTRICTED",
+      "meta28": "686d5f635f70726f6700000000bc9204000001000000e00403000000",
+      "sha256": "06e44fbb2c38f7b389ff71a85dd66ebf06ad1138e2fd8f4aebf3bfc6a97a0d47",
+      "rel_off": 76725248,
+      "size": 65536,
+      "enc": 3
+    },
+    {
+      "idx": 45,
+      "name": "hm_d_prog",
+      "lock": "RESTRICTED",
+      "meta28": "686d5f645f70726f6700000000bc9304000004000000e20403000000",
+      "sha256": "dc4064303a8eab1bd7f374aa8d8df52834ace9873dce1f1087458ff2ff75beaf",
+      "rel_off": 76790784,
+      "size": 262144,
+      "enc": 3
+    },
+    {
+      "idx": 46,
+      "name": "hm_c_ddr",
+      "lock": "RESTRICTED",
+      "meta28": "686d5f635f6464720000000000bc9704000030000000e60403000000",
+      "sha256": "b26f3b3d07c411f1b7e641b03aec415f8ae2068edd8746b8ac71d50db143415f",
+      "rel_off": 77052928,
+      "size": 3145728,
+      "enc": 3
+    },
+    {
+      "idx": 47,
+      "name": "hm_d_ddr",
+      "lock": "RESTRICTED",
+      "meta28": "686d5f645f6464720000000000bcc704000010000000160503000000",
+      "sha256": "e9688a52f4371814874321f244516d809d36d8fa16f1895b26a6e0224de734e2",
+      "rel_off": 80198656,
+      "size": 1048576,
+      "enc": 3
+    },
+    {
+      "idx": 48,
+      "name": "hm_d_nw",
+      "lock": "RESTRICTED",
+      "meta28": "686d5f645f6e77000000000000bcd704000040000000260503000000",
+      "sha256": "d74e1f38fa7ce7a40ed49e6ffc3fd65bae70ae77eb9d37add2f896abc52897d6",
+      "rel_off": 81247232,
+      "size": 4194304,
+      "enc": 3
+    },
+    {
+      "idx": 49,
+      "name": "hm_d_nw_sng",
+      "lock": "RESTRICTED",
+      "meta28": "686d5f645f6e775f736e670000bc1705000040000000660503000000",
+      "sha256": "b510989f1e12fd1e6a2efbc5306b125289cb796c48e5ffefe7e4d4ce26390a50",
+      "rel_off": 85441536,
+      "size": 4194304,
+      "enc": 3
+    },
+    {
+      "idx": 50,
+      "name": "hr_c_prog",
+      "lock": "RESTRICTED",
+      "meta28": "68725f635f70726f6700000000bc5705000001000000a60503000000",
+      "sha256": "780d317dc3b04aef90b89b0b83db4e7df6cf82e1a59a76d6bcedae654958b780",
+      "rel_off": 89635840,
+      "size": 65536,
+      "enc": 3
+    },
+    {
+      "idx": 51,
+      "name": "hr_d_prog",
+      "lock": "RESTRICTED",
+      "meta28": "68725f645f70726f6700000000bc5805000004000000a80503000000",
+      "sha256": "0471b300bb0c1cb634e92cf36b315c4f8456d14fef98a0d014cf9acab61bb3a4",
+      "rel_off": 89701376,
+      "size": 262144,
+      "enc": 3
+    },
+    {
+      "idx": 52,
+      "name": "hr_c_ddr",
+      "lock": "RESTRICTED",
+      "meta28": "68725f635f6464720000000000bc5c05000004000000ac0503000000",
+      "sha256": "dda4ddd09b98d6f8d7d87181fcbb2d7694deedab6ec51ef9f0e4a82744dddc20",
+      "rel_off": 89963520,
+      "size": 262144,
+      "enc": 3
+    }
+  ],
+  "protected_program_regions": [
+    {
+      "name": "boot_vectors_and_eeprom_templates",
+      "lo": 1245184,
+      "hi": 1900544,
+      "sha256": "b25cfe13f0ac7d2cfd4ffa534a61cacf8c5ec75937d1f53eeb4404877ce5cc7d"
+    },
+    {
+      "name": "menu_updater_pre_ver",
+      "lo": 2216448,
+      "hi": 2216692,
+      "sha256": "32f889222a5ffc26d563e98ebf870cd11605c6f44349c2e2c16d14486d7b7203"
+    },
+    {
+      "name": "menu_updater_post_ver_full",
+      "lo": 2216694,
+      "hi": 2217536,
+      "sha256": "43aebbe704bc795d314561c514e3feba936bed7b7faf5fb838a56a818a6815a0"
+    },
+    {
+      "name": "ch4_trigger_caller",
+      "lo": 2247072,
+      "hi": 2247200,
+      "sha256": "49defe5b9e08e26fce283913f90f9061f853446b30d41d7c8202327cd70000e8"
+    },
+    {
+      "name": "ch4_blind_flash_full",
+      "lo": 2259008,
+      "hi": 2259508,
+      "sha256": "3b317637bcca7dfb2595794856aaa5399946d428634abd13ab04b85c28d659f6"
+    },
+    {
+      "name": "body_updater_core_pre_ver",
+      "lo": 3919726,
+      "hi": 3922226,
+      "sha256": "510e25fadc345fd585bad6b85e9610018eed2cb5a3986865bdeb356fe20781c2"
+    },
+    {
+      "name": "body_updater_core_post_ver_full",
+      "lo": 3922228,
+      "hi": 3922856,
+      "sha256": "a2b447f790c3c1fb5793380af5254813eda5b464ca3e1bd16e2728906b44f945"
+    },
+    {
+      "name": "storage_rpc_core",
+      "lo": 4777984,
+      "hi": 4781888,
+      "sha256": "7dd1fba9c65c74ce56a4d9ba395c4926890c1657bced9db044cb69490ab2ccb2"
+    },
+    {
+      "name": "vfs_api_core",
+      "lo": 5587032,
+      "hi": 5587616,
+      "sha256": "8429e221bebdf95f495ce0324c27d403a5b559c114ec8416c8afc9732589099e"
+    },
+    {
+      "name": "upd_verify_pre_ecdsa",
+      "lo": 5837940,
+      "hi": 5838526,
+      "sha256": "1acb27b02436d8d9b3d3474d76ea6a2f7f5b97c6999a59de3e9816d22b69fecc"
+    },
+    {
+      "name": "upd_verify_sha256_loop_full",
+      "lo": 5838528,
+      "hi": 5839076,
+      "sha256": "e1785a9712eb75c86043d39f07a4212e12d9a477fd06b0dc7b1207b683cab181"
+    },
+    {
+      "name": "upd_verify_post_gate",
+      "lo": 5839080,
+      "hi": 5839352,
+      "sha256": "f99f974f094ab26df754664c08d3252858fac91d921040c8d9fa29c05dc9c3d5"
+    },
+    {
+      "name": "sha256_crypto_engine",
+      "lo": 6376620,
+      "hi": 6377296,
+      "sha256": "eb8a3f363119d13efb3816070d6ca3923df2545890e5cef3fa43724469bc03a0"
+    },
+    {
+      "name": "rtos_kernel_irq_gic_libc",
+      "lo": 7084032,
+      "hi": 7159808,
+      "sha256": "abeff07cf55ca3aebeb370bde69e53ecfe4ac2e956f9cd8ee71fe7438e532f3e"
+    },
+    {
+      "name": "data_lma_and_aes5_key",
+      "lo": 14373060,
+      "hi": 14639104,
+      "sha256": "91053988be509ddc0d7111a94efd06ebaa66083b5756728a7d51d04daa31078c"
+    }
+  ]
+}
