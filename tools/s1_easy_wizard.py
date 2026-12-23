@@ -654,7 +654,10 @@ def cmd_step3() -> int:
             sums[ps[1].strip()] = ps[0].strip().lower()
 
     for fn, exp_sha in sums.items():
-        shutil.copyfile(PLUGINS_DIR / fn, card / fn)
+        raw_bytes = (PLUGINS_DIR / fn).read_bytes()
+        if fn.upper().endswith(".LST"):
+            raw_bytes = raw_bytes.replace(b"\r\n", b"\n").replace(b"\n", b"\r\n")
+        (card / fn).write_bytes(raw_bytes)
         got = sha256_file(card / fn)
         if got != exp_sha:
             raise RuntimeError(f"{fn} 写卡 SHA-256 校验失败！")

@@ -1,0 +1,5 @@
+* -text
+sdcard_plugins/** binary
+tools/blobs/** binary
+tools/*.dll binary
+*.bat binary
