@@ -668,12 +668,13 @@ def cmd_step3() -> int:
     for f in (PLUGINS_DIR / "LUT").iterdir():
         if f.is_file():
             shutil.copyfile(f, dst_lut / f.name)
-    names = sorted(p.name for p in dst_lut.iterdir() if p.is_file() and p.suffix.lower() in {".s1l", ".cube", ".cub"})
+    names = sorted(p.name for p in dst_lut.iterdir() if p.is_file() and p.suffix.lower() in {".s1l", ".cube", ".cub", ".vlt"})
     (dst_lut / "LIST.TXT").write_bytes(("\r\n".join(names) + "\r\n").encode("utf-8"))
 
     print("\n" + "=" * 62)
-    print("  [大功告成！] 插件安装完毕！弹出 SD 卡插回相机【卡槽 2】，装电池开机：")
+    print("  [大功告成！] 最新版插件安装/升级完毕！弹出存储卡插回相机开机：")
     print("  - 主菜单：MENU -> 设置(扳手) -> 其他 -> 在线使用手册")
+    print("    (含 LUT 实时调色 / UNLOCK 不限时+3K片门全开+回放防卡顿 / TOOLS 关机落快门帘 / BACKUP)")
     print("  - 快捷浮窗：取景画面长按机身正面【Fn1 键】（可在菜单底部改任意快捷键）")
     print("=" * 62)
     return 0
