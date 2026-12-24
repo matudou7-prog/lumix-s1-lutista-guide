@@ -2,6 +2,8 @@
 
 ![松下 DC-S1 机内实时 LUT + 视频不限时 傻瓜级刷机教程封面](assets/cover_16x9.png)
 
+> **Language / 语言切换**: **简体中文（当前）** ｜ **[English Homepage (README_EN.md)](README_EN.md)** ｜ **[All-English Repo & 1080p English Video (lumix-s1-lutista-guide-en)](https://github.com/matudou7-prog/lumix-s1-lutista-guide-en)**
+
 > [!IMPORTANT]
 > ### 非原创搬运声明与致谢
 > **本人不是底层固件与插件的原创开发者。** 本仓库仅面向零基础摄影师，将原作者的开源代码整理为 Windows 双击向导脚本与傻瓜级视频/纯文字步骤教程。
